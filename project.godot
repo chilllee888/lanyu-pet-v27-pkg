@@ -1,0 +1,38 @@
+; Engine configuration file.
+; Godot 4.3 Android Project - 澜屿居 (Phase 2.5 高精实景 + 动态宠物 + 毛玻璃 UI)
+
+config_version=5
+
+[application]
+
+config/name="澜屿居"
+config/description="现代海景家园 × 动森式小岛 × 霜汐狐/星澜幼鲸/暖灯小浣熊 × 植物花房/教做饭/钓鱼水族馆/视唱练耳/英语"
+run/main_scene="res://scenes/main_home.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[autoload]
+
+GameState="*res://scripts/autoload/game_state.gd"
+AdaptiveEngine="*res://scripts/autoload/adaptive_engine.gd"
+AudioSynth="*res://scripts/autoload/audio_synth.gd"
+
+[display]
+
+window/size/viewport_width=1080
+window/size/viewport_height=1920
+window/size/window_width_override=450
+window/size/window_height_override=800
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
